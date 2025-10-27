@@ -1,0 +1,79 @@
+/* style.css */
+
+/* Gaya untuk seluruh aplikasi */
+.root {
+    -fx-background-color: #F8F8F8; /* Warna latar belakang umum (Abu-abu sangat muda) */
+}
+
+/* Kotak Pelanggan (Sidebar) */
+#pelanggan-box {
+    -fx-background-color: #E0F7FA; /* Biru muda cerah */
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-padding: 20px;
+}
+
+/* Label Pelanggan dan Status */
+#pelanggan-box .label {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #00796B; /* Biru kehijauan gelap */
+}
+
+/* Input Fields */
+.text-field, .combo-box {
+    -fx-font-size: 13px;
+    -fx-border-color: #B2DFDB;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-background-color: white;
+}
+
+/* Tombol */
+.button {
+    -fx-font-weight: bold;
+    -fx-background-color: #00BCD4; /* Biru Cyan */
+    -fx-text-fill: white;
+    -fx-padding: 8px 15px;
+    -fx-background-radius: 5px;
+    -fx-cursor: hand;
+}
+
+/* Hover effect untuk Tombol */
+.button:hover {
+    -fx-background-color: #00ACC1;
+}
+
+/* Tombol Khusus untuk Keluar (Merah) */
+#keluar-btn {
+    -fx-background-color: #FF5252; /* Merah cerah */
+}
+
+#keluar-btn:hover {
+    -fx-background-color: #F44336;
+}
+
+/* Tabel */
+.table-view {
+    -fx-border-color: #B2DFDB;
+    -fx-border-width: 1px;
+    -fx-background-color: white;
+    -fx-background-radius: 5px;
+    -fx-border-radius: 5px;
+}
+
+/* Header Kolom Tabel */
+.table-view .column-header-background {
+    -fx-background-color: #80DEEA; /* Biru muda */
+}
+
+.table-view .column-header .label {
+    -fx-font-weight: bold;
+    -fx-text-fill: #004D40; /* Hijau gelap */
+}
+
+/* Baris Tabel */
+.table-row-cell:filled:selected {
+    -fx-background-color: #4DB6AC; /* Teal */
+    -fx-text-fill: white;
+}
